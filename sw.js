@@ -1,4 +1,4 @@
-const CACHE='aj-studio-v1.2.0';
+const CACHE='aj-studio-v1.3.0';
 const ASSETS=['./','./index.html','./styles.css','./app.js','./pwa.js','./assets/jszip.min.js','./manifest.webmanifest','./icons/icon-192.png','./icons/icon-512.png','./icons/maskable-512.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS))));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const k of await caches.keys())if(k.startsWith('aj-studio-')&&k!==CACHE)await caches.delete(k);await self.clients.claim()})()));

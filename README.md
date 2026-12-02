@@ -21,3 +21,6 @@ Supports the original 704 × 703 layout with one or two visible unlocked photo s
 - Date and AI image text tags now use the PLP background enabled flag, color/alpha, corner radius, four-sided padding, font weight, scale and opacity. The app still automatically anchors them to the lower photo corners. Separate decorative shape layers are not automatically linked to tags.
 - Reimport an edited PLP to replace the stored template in the matching photo-count slot.
 - Service worker cache bumped to v1.2.0.
+
+## v1.3
+Drag/pinch/wheel photo framing, fine font buttons and local sliders, warning-only overflow exports.
